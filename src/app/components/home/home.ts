@@ -1,9 +1,10 @@
 import { Component, inject, OnInit } from '@angular/core';
 import { Database } from '../../services/database';
+import { ImportedModule } from '../../modules/imported/imported-module';
 
 @Component({
   selector: 'app-home',
-  imports: [],
+  imports: [ImportedModule],
   templateUrl: './home.html',
   styleUrl: './home.css',
 })
